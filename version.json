@@ -1,0 +1,59 @@
+{
+  "version": "1.85.0",
+  "fecha": "2026-12-23",
+  "notas": "Editar la ruta en el PC y en el celular: borrar trayectos y cambiar, quitar o agregar puntos. Borrar ruta en el PC va a la papelera.",
+  "pc": {
+    "version": "1.85.0",
+    "archivo": "Instalador_TrazaCoffee_1.85.0.exe",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/Instalador_TrazaCoffee_1.85.0.exe",
+    "sha256": "0728c39e3ce4239afb248922f837d5d127f8e327f7b5b7aaa7f9b962577406e1"
+  },
+  "punto": {
+    "version": "1.85.0",
+    "archivo": "Instalador_TrazaCoffee_Punto_de_Compra_1.85.0.exe",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/Instalador_TrazaCoffee_Punto_de_Compra_1.85.0.exe",
+    "sha256": "585b7d75eeffadeaf85b49258cfab5bc675f1580c4dc648b1a3de06bd72549d8"
+  },
+  "campo": {
+    "version": "1.85.0",
+    "archivo": "Instalador_TrazaCoffee_Escritorio_1.85.0.exe",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/Instalador_TrazaCoffee_Escritorio_1.85.0.exe",
+    "sha256": "1cb5bac61e947f26b38ca0386ba7bb8064b3cfd07b8500679da184b2917de5a8"
+  },
+  "apk": {
+    "version": "1.85.0",
+    "archivo": "TrazaCoffee_App_1.85.0.apk",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/TrazaCoffee_App_1.85.0.apk",
+    "sha256": "c9d2c6d04500809c57802fbd49619131350d554b4579e7a647a1bba598b20183"
+  },
+  "apk_tecnico": {
+    "version": "1.85.0",
+    "archivo": "TrazaCoffee_App_Tecnico_1.85.0.apk",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/TrazaCoffee_App_Tecnico_1.85.0.apk",
+    "sha256": "d608818881011c8ffd3f6fe3e8b59dbc047c206679e1b069449dbae9f75559ac"
+  },
+  "apk_productor": {
+    "version": "1.85.0",
+    "archivo": "TrazaCoffee_App_Productor_1.85.0.apk",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/TrazaCoffee_App_Productor_1.85.0.apk",
+    "sha256": "cad5ca0a6de5fa1a0a57f6728b547cba5cdd4714e3f8abea16245a696822c985"
+  },
+  "apk_beneficio": {
+    "version": "1.85.0",
+    "archivo": "TrazaCoffee_App_Beneficio_Seco_1.85.0.apk",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/TrazaCoffee_App_Beneficio_Seco_1.85.0.apk",
+    "sha256": "ffb9aad5737b51b7821729009c513f145be43e9e32a6003d8521538af8bf9f60"
+  },
+  "apk_compra": {
+    "version": "1.85.0",
+    "archivo": "TrazaCoffee_App_Punto_de_Compra_1.85.0.apk",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/TrazaCoffee_App_Punto_de_Compra_1.85.0.apk",
+    "sha256": "0da1a9c882f4d935d46ee1f0acff70a2bca0f0c66e27cf4a95502651bde84db8"
+  },
+  "apk_puntomovil": {
+    "version": "1.85.0",
+    "archivo": "TrazaCoffee_Punto_de_Compra_Movil_1.85.0.apk",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/TrazaCoffee_Punto_de_Compra_Movil_1.85.0.apk",
+    "sha256": "d9f0dd2dc0a66a42b892384b70b52930eb4af27b17bcdeaa13a051d9e7db1bc2"
+  }
+}
