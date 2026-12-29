@@ -1,0 +1,59 @@
+{
+  "version": "1.88.0",
+  "fecha": "2026-12-29",
+  "notas": "App del productor: venta de café mojado, descuento en ventas, Compras, cuentas en el inicio (compras, ventas y utilidad) y Siguiente con voz.",
+  "pc": {
+    "version": "1.88.0",
+    "archivo": "Instalador_TrazaCoffee_1.88.0.exe",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/Instalador_TrazaCoffee_1.88.0.exe",
+    "sha256": "1d7e8134d232c0907c46c0cd136be00bc3dec9563df8ca83c237ac6385a34c22"
+  },
+  "punto": {
+    "version": "1.88.0",
+    "archivo": "Instalador_TrazaCoffee_Punto_de_Compra_1.88.0.exe",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/Instalador_TrazaCoffee_Punto_de_Compra_1.88.0.exe",
+    "sha256": "ffdde23b6e1577453965c0eef089f8e727d3f1d68edae5090fc86ac90f414401"
+  },
+  "campo": {
+    "version": "1.88.0",
+    "archivo": "Instalador_TrazaCoffee_Escritorio_1.88.0.exe",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/Instalador_TrazaCoffee_Escritorio_1.88.0.exe",
+    "sha256": "bffaad9254e7f24b925d3c4bd8ee8d116e26a8787ce4118277d4860b3ae34154"
+  },
+  "apk": {
+    "version": "1.88.0",
+    "archivo": "TrazaCoffee_App_1.88.0.apk",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/TrazaCoffee_App_1.88.0.apk",
+    "sha256": "ee93c08d19ba5261d93467314679870baaf21617187d6ff750f2af083aa9ac95"
+  },
+  "apk_tecnico": {
+    "version": "1.88.0",
+    "archivo": "TrazaCoffee_App_Tecnico_1.88.0.apk",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/TrazaCoffee_App_Tecnico_1.88.0.apk",
+    "sha256": "6f104371df623d7493cc906cb21f930a6a5fe1584ea710dfe96470a3fe32212f"
+  },
+  "apk_productor": {
+    "version": "1.88.0",
+    "archivo": "TrazaCoffee_App_Productor_1.88.0.apk",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/TrazaCoffee_App_Productor_1.88.0.apk",
+    "sha256": "d8c825709a4130c318cc37bd9de6eda06af39f5f797d1ade10f4d483478ba801"
+  },
+  "apk_beneficio": {
+    "version": "1.88.0",
+    "archivo": "TrazaCoffee_App_Beneficio_Seco_1.88.0.apk",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/TrazaCoffee_App_Beneficio_Seco_1.88.0.apk",
+    "sha256": "ebd66baad356dd90ed4b8213746bf445ceea048a8855fd20ec30304c17271d79"
+  },
+  "apk_compra": {
+    "version": "1.88.0",
+    "archivo": "TrazaCoffee_App_Punto_de_Compra_1.88.0.apk",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/TrazaCoffee_App_Punto_de_Compra_1.88.0.apk",
+    "sha256": "5bd637cad7b3197028e5744a5a82e04b19c7143ed316efbffddd4a714ceef360"
+  },
+  "apk_puntomovil": {
+    "version": "1.88.0",
+    "archivo": "TrazaCoffee_Punto_de_Compra_Movil_1.88.0.apk",
+    "url": "https://raw.githubusercontent.com/sypagroindustriales-cyber/traza-coffee-descargas/main/TrazaCoffee_Punto_de_Compra_Movil_1.88.0.apk",
+    "sha256": "b7e12b914bc3bc6d710641a8c013ed6a2c1ded6f69ba875b5f516328661a7a7c"
+  }
+}
